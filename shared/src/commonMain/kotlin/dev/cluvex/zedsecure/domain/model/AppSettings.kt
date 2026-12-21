@@ -29,10 +29,7 @@ enum class ScreenTransition {
 enum class AppLanguage(val tag: String?) {
     System(null),
     English("en"),
-    Persian("fa"),
-    Chinese("zh"),
-    Russian("ru"),
-    Spanish("es"),
+    Arabic("ar"),
 }
 
 enum class RoutingMode { Global, BypassLan, BypassIran, BypassLanAndIran }
