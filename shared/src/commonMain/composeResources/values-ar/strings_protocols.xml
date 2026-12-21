@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sbx_sudoku_key">المفتاح</string>
+    <string name="sbx_sudoku_table">الجدول</string>
+    <string name="sbx_sudoku_packed">الرابط المضغوط</string>
+    <string name="sbx_sudoku_custom_tables">جداول مخصصة (مفصولة بفواصل)</string>
+    <string name="sbx_http_mask">تمويه HTTP</string>
+    <string name="sbx_mask_mode_hint">يجب أن يتطابق وضع التمويه مع إعدادات الخادم، وإلا فسيتم إغلاق الاتصال.</string>
+    <string name="sbx_https">HTTPS</string>
+    <string name="sbx_multiplex">تعدد الإرسال</string>
+    <string name="sbx_pinned_cert">سلسلة الشهادات المثبتة (SHA-256)</string>
+    <string name="sbx_shadowquic_sni_hint">استخدم النطاق الذي يستعيره الخادم لمظهر TLS، وإلا فقد تفشل المصافحة.</string>
+    <string name="sbx_port_range">نطاق المنافذ (مثلاً 27110-27113)</string>
+    <string name="sbx_handshake">المصافحة</string>
+    <string name="sbx_mtu">وحدة النقل القصوى (MTU)</string>
+    <string name="sbx_traffic_pattern">نمط حركة المرور</string>
+    <string name="sbx_http3">HTTP/3 (QUIC)</string>
+</resources>
