@@ -1,0 +1,11 @@
+
+<resources>
+    <string name="noir_home_quick">إجراءات سريعة</string>
+    <string name="noir_home_all_servers">كل الخوادم</string>
+    <string name="noir_home_session_total">إجمالي الجلسة</string>
+    <string name="noir_home_tap_disconnect">اضغط لقطع الاتصال</string>
+    <string name="noir_home_info_failed">تعذر جلب معلومات الشبكة</string>
+    <string name="noir_home_route">مسار الاتصال</string>
+    <string name="noir_home_this_device">هذا الجهاز</string>
+    <string name="noir_home_your_network">شبكتك</string>
+</resources>
