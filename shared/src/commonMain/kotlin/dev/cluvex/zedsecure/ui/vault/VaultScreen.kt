@@ -185,18 +185,29 @@ fun VaultScreen(
             onCreate = { chosen, form, combine ->
                 sealing = true
                 sealScope.launch {
-                    val files = runCatching {
-                        withContext(Dispatchers.Default) {
-                            repository.lockedRequests(chosen, form, combine)
-                                .map { (request, fileName) -> fileName to repository.createLockedZsx(request) }
-                        }
-                    }.getOrNull()
-                    sealing = false
-                    if (files != null) {
-                        platform.shareFiles(files)
-                        showCreate = false
-                    }
+    val result = runCatching {
+        withContext(Dispatchers.Default) {
+            repository.lockedRequests(chosen, form, combine)
+                .map { (request, fileName) ->
+                    fileName to repository.createLockedZsx(request)
                 }
+        }
+    }
+
+    sealing = false
+
+    val files = result.getOrElse { error ->
+        platform.toast(
+            error.message ?: "الكونفك مقفول، لا يسمح بمشاركته أو إعادة تصديره"
+        )
+        null
+    }
+
+    if (files != null) {
+        platform.shareFiles(files)
+        showCreate = false
+    }
+}
             },
         )
     }
