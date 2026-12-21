@@ -70,4 +70,52 @@
     <string name="noir_customize_block_quick_sub">أسرع الخوادم التي تم اختبارها</string>
     <string name="noir_customize_block_plan">الخطة</string>
     <string name="noir_customize_block_plan_sub">البيانات والأيام المتبقية في الاشتراك</string>
+    
+
+    <string name="noir_customize_speed">سرعة الحركة</string>
+    <string name="noir_customize_reduced_note">تقليل الحركة مفعّل في الواجهة، لذلك ستبقى الرسوم المتحركة متوقفة.</string>
+    <string name="noir_customize_press">تأثير الضغط المرن</string>
+    <string name="noir_customize_press_sub">تتحرك البطاقات قليلاً عند الضغط عليها</string>
+    <string name="noir_customize_press_demo">اضغط هنا</string>
+    <string name="noir_customize_tilt">الإمالة</string>
+    <string name="noir_customize_tilt_sub">تميل البطاقات باتجاه إصبعك</string>
+    <string name="noir_customize_tilt_demo">اسحب هنا</string>
+    <string name="noir_customize_rolling">الأرقام المتحركة</string>
+    <string name="noir_customize_rolling_sub">تتحرك الأرقام عند تغيير قيمتها</string>
+    <string name="noir_customize_blur">الضبابية</string>
+    <string name="noir_customize_blur_sub">تأثير الزجاج المصنفر خلف شريط التنقل</string>
+    <string name="noir_customize_blur_strength">قوة الضبابية</string>
+
+    <string name="noir_customize_dock_labels">التسميات</string>
+    <string name="noir_customize_dock_labels_sub">أسماء أسفل الأيقونات</string>
+    <string name="noir_customize_dock_autohide">الإخفاء أثناء التمرير</string>
+    <string name="noir_customize_dock_autohide_sub">يختفي الشريط عند التمرير إلى الأسفل</string>
+    <string name="noir_customize_status_pill">مؤشر الحالة</string>
+    <string name="noir_customize_status_pill_sub">حالة الاتصال فوق شريط التنقل</string>
+
+    <string name="noir_customize_row_flag">العلم</string>
+    <string name="noir_customize_row_flag_sub">إظهار علم دولة كل خادم في القائمة. يجب تفعيل خيار إظهار مواقع الخوادم أيضاً.</string>
+    <string name="noir_customize_row_signal">أشرطة الإشارة</string>
+    <string name="noir_customize_row_ping">زمن الاستجابة</string>
+    <string name="noir_customize_row_protocol">البروتوكول</string>
+    <string name="noir_customize_density">كثافة العرض</string>
+    <string name="noir_customize_density_compact">مضغوط</string>
+    <string name="noir_customize_density_normal">عادي</string>
+    <string name="noir_customize_density_roomy">واسع</string>
+    <string name="noir_customize_sample_server">خادم تجريبي</string>
+
+    <string name="noir_customize_font">الخط</string>
+    <string name="noir_customize_font_expanded">موسع</string>
+    <string name="noir_customize_font_system">خط النظام</string>
+    <string name="noir_customize_numbers">الأرقام</string>
+    <string name="noir_customize_numbers_mono">أحادي المسافة</string>
+    <string name="noir_customize_numbers_same">مثل النص</string>
+    <string name="noir_customize_font_note">تحتفظ النصوص الفارسية والروسية بخطوطها الخاصة. يؤثر هذا الخيار على الأحرف اللاتينية.</string>
+
+    <string name="noir_customize_haptics">الاهتزاز اللمسي</string>
+    <string name="noir_customize_haptics_sub">اهتزازات خفيفة عند الضغط وتغيير المفاتيح</string>
+
+    <string name="noir_customize_reset">إعادة ضبط Noir</string>
+    <string name="noir_customize_reset_sub">ستعود جميع خيارات Noir إلى إعداداتها الافتراضية، ولن تتغير التصاميم الأخرى.</string>
+    <string name="noir_customize_reset_confirm">إعادة ضبط Noir؟</string>
 </resources>
