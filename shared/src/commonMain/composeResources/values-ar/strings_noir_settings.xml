@@ -1,0 +1,73 @@
+
+<resources>
+    <string name="noir_settings_design_name">Noir</string>
+    <string name="noir_settings_search">البحث في الإعدادات</string>
+    <string name="noir_settings_no_results">لا توجد نتائج تطابق "%1$s"</string>
+    <string name="noir_settings_customize_title">تخصيص Noir</string>
+    <string name="noir_settings_customize_sub">الألوان والأشكال والحركة والرئيسية والمزيد</string>
+    <string name="noir_settings_on">تشغيل</string>
+    <string name="noir_settings_off">إيقاف</string>
+    <string name="noir_settings_show">إظهار</string>
+    <string name="noir_settings_hide">إخفاء</string>
+
+    <string name="noir_customize_title">التخصيص</string>
+    <string name="noir_customize_sub">تخصيص جميع أجزاء تصميم Noir</string>
+    <string name="noir_customize_search">البحث عن الخيارات</string>
+    <string name="noir_customize_colour">اللون</string>
+    <string name="noir_customize_shape">الشكل</string>
+    <string name="noir_customize_home">الرئيسية</string>
+    <string name="noir_customize_motion">الحركة</string>
+    <string name="noir_customize_dock">شريط التنقل</string>
+    <string name="noir_customize_rows">صفوف الخوادم</string>
+    <string name="noir_customize_type">النوع</string>
+    <string name="noir_customize_feel">المظهر والإحساس</string>
+
+    <string name="noir_customize_accent">اللون المميز</string>
+    <string name="noir_customize_accent_lime">ليموني</string>
+    <string name="noir_customize_accent_chalk">طباشيري</string>
+    <string name="noir_customize_accent_ice">جليدي</string>
+    <string name="noir_customize_accent_ember">جمري</string>
+    <string name="noir_customize_accent_rose">وردي</string>
+    <string name="noir_customize_accent_violet">بنفسجي</string>
+    <string name="noir_customize_accent_mint">نعناعي</string>
+    <string name="noir_customize_accent_gold">ذهبي</string>
+    <string name="noir_customize_accent_custom">مخصص</string>
+    <string name="noir_customize_custom_colour">لون مميز مخصص</string>
+    <string name="noir_customize_ground">الخلفية</string>
+    <string name="noir_customize_ground_carbon">كربوني</string>
+    <string name="noir_customize_ground_black">أسود</string>
+    <string name="noir_customize_ground_ink">حبر داكن</string>
+    <string name="noir_customize_glow">التوهج</string>
+    <string name="noir_customize_glow_sub">إضاءة ناعمة خلف الشاشة الرئيسية</string>
+    <string name="noir_customize_glow_strength">قوة التوهج</string>
+    <string name="noir_customize_flag_glow">ألوان العلم</string>
+    <string name="noir_customize_flag_glow_sub">تلوين التوهج بألوان علم دولة الخروج</string>
+    <string name="noir_customize_corners">استدارة الزوايا</string>
+
+    <string name="noir_customize_hero">العنصر الرئيسي</string>
+    <string name="noir_customize_hero_flag">العلم</string>
+    <string name="noir_customize_hero_globe">الكرة الأرضية</string>
+    <string name="noir_customize_hero_tunnel">النفق</string>
+    <string name="noir_customize_hero_glow">التوهج</string>
+    <string name="noir_customize_hero_minimal">بسيط</string>
+    <string name="noir_customize_stars">النجوم</string>
+    <string name="noir_customize_stars_sub">نجوم متحركة خلف النفق والكرة الأرضية</string>
+    <string name="noir_customize_flash">وميض الوصول</string>
+    <string name="noir_customize_flash_sub">وميض قصير عند اتصال النفق</string>
+    <string name="noir_customize_board">لوحة دولة الخروج</string>
+    <string name="noir_customize_board_flap">لوحة ميكانيكية</string>
+    <string name="noir_customize_board_plain">عادية</string>
+    <string name="noir_customize_connect">زر الاتصال</string>
+    <string name="noir_customize_connect_pill">بيضاوي</string>
+    <string name="noir_customize_connect_ring">حلقي</string>
+    <string name="noir_customize_connect_slide">منزلق</string>
+    <string name="noir_customize_blocks">بطاقات الرئيسية</string>
+    <string name="noir_customize_blocks_sub">إظهار وإخفاء وترتيب البطاقات أسفل العنصر الرئيسي</string>
+    <string name="noir_customize_block_board_sub">دولة ومدينة الخروج</string>
+    <string name="noir_customize_block_speed">السرعة</string>
+    <string name="noir_customize_block_speed_sub">سرعة التنزيل والرفع المباشرة</string>
+    <string name="noir_customize_block_quick">اتصال سريع</string>
+    <string name="noir_customize_block_quick_sub">أسرع الخوادم التي تم اختبارها</string>
+    <string name="noir_customize_block_plan">الخطة</string>
+    <string name="noir_customize_block_plan_sub">البيانات والأيام المتبقية في الاشتراك</string>
+</resources>
