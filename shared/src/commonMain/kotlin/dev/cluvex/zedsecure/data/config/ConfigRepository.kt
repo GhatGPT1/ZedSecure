@@ -1753,7 +1753,16 @@ class ConfigRepository(private val store: KeyValueStore) {
     fun createLockedZsx(request: ZsxSealRequest): ByteArray = ZsxCrypto.seal(request)
 
     fun lockedRequests(chosen: List<VpnProfile>, form: ZsxSealRequest, combine: Boolean): List<Pair<ZsxSealRequest, String>> {
+        require(chosen.isNotEmpty()) {
+            "No config selected"
+        }
+
+        require(chosen.none { it.isLocked }) {
+            "الكونفك مقفول، لا يسمح بمشاركته أو إعادة تصديره"
+        }
+
         val members = if (combine) autoMembersOf(chosen) else emptyList()
+    
         val group = if (members.size > 1) {
             runCatching { XrayJsonBuilder.buildAutoSelect(members, AutoSelectTuning()).json }.getOrNull()
         } else {
