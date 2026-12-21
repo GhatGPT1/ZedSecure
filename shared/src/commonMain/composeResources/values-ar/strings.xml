@@ -1,0 +1,195 @@
+
+<resources>
+    <string name="app_name">ZedSecure</string>
+
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_servers">الخوادم</string>
+    <string name="servers_count">%1$d خادم</string>
+    <string name="servers_add">إضافة خادم</string>
+    <string name="servers_add_clipboard">استيراد من الحافظة</string>
+    <string name="servers_add_manual">إضافة يدوية</string>
+    <string name="servers_add_custom">إعداد مخصص (JSON)</string>
+    <string name="servers_imported">تم استيراد %1$d خادم</string>
+    <string name="servers_add_file">استيراد من ملف (.ovpn, .conf, .json, .zip)</string>
+    <string name="ovpn_credentials_title">تسجيل الدخول إلى OpenVPN</string>
+    <string name="ovpn_credentials_body">يطلب %1$s اسم المستخدم وكلمة المرور.</string>
+    <string name="ovpn_username">اسم المستخدم</string>
+    <string name="ovpn_password">كلمة المرور</string>
+    <string name="servers_rename">إعادة تسمية</string>
+    <string name="servers_actions">المزيد من الخيارات</string>
+    <string name="servers_empty_title">لا توجد خوادم بعد</string>
+    <string name="servers_empty_body">الصق رابط مشاركة أو أضف خادماً يدوياً أو اشترك في قائمة خوادم.</string>
+    <string name="action_share">مشاركة</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_add">إضافة</string>
+    <string name="locked_cannot_share">لا يمكن إعادة مشاركة الإعدادات المقفلة</string>
+
+    <string name="manual_protocol">البروتوكول</string>
+    <string name="manual_remark">الاسم</string>
+    <string name="manual_address">العنوان</string>
+    <string name="manual_port">المنفذ</string>
+    <string name="manual_uuid">معرّف UUID</string>
+    <string name="manual_password">كلمة المرور</string>
+    <string name="manual_alter_id">معرّف Alter ID</string>
+    <string name="manual_flow">نوع التدفق (xtls-rprx-vision)</string>
+    <string name="manual_ss_method">طريقة التشفير</string>
+    <string name="manual_transport">وسيلة النقل</string>
+    <string name="manual_host">المضيف</string>
+    <string name="manual_path">المسار</string>
+    <string name="manual_service_name">اسم خدمة gRPC</string>
+    <string name="manual_security">الأمان</string>
+    <string name="manual_sni">اسم خادم SNI</string>
+    <string name="manual_alpn">ALPN</string>
+    <string name="manual_fingerprint">البصمة</string>
+    <string name="manual_cipher_suites">مجموعات التشفير</string>
+    <string name="manual_public_key">المفتاح العام (pbk)</string>
+    <string name="manual_short_id">المعرّف المختصر (sid)</string>
+
+    <string name="subs_title">الاشتراكات</string>
+    <string name="subs_add">إضافة اشتراك</string>
+    <string name="subs_add_and_fetch">إضافة وجلب الخوادم</string>
+    <string name="subs_existing">اشتراكاتك</string>
+    <string name="groups_add">مجموعة جديدة</string>
+    <string name="groups_name">اسم المجموعة</string>
+    <string name="groups_move">نقل إلى مجموعة</string>
+    <string name="select_multiple">تحديد عدة خوادم</string>
+    <string name="select_count">تم تحديد %1$d</string>
+    <string name="select_all">الكل</string>
+    <string name="select_none">إلغاء التحديد</string>
+    <string name="select_moved">تم نقل %1$d خادم</string>
+    <string name="select_delete_confirm">هل تريد حذف الخوادم المحددة وعددها %1$d؟ لا يمكن التراجع عن ذلك.</string>
+    <string name="groups_manual">يدوي</string>
+    <string name="subs_name">الاسم</string>
+    <string name="subs_url">الرابط</string>
+    <string name="subs_update">تحديث</string>
+    <string name="subs_reorder">اسحب لتغيير الترتيب</string>
+    <string name="subs_update_all">تحديث الكل</string>
+    <string name="subs_updated">تم التحديث: %1$d خادم</string>
+    <string name="subs_failed">فشل تحديث الاشتراك</string>
+    <string name="subs_saved_unreachable">تم حفظ الاشتراك "%1$s"، لكن تعذر تنزيله حالياً. حدّثه عندما يتوفر الاتصال.</string>
+    <string name="subs_rename">إعادة تسمية المجموعة</string>
+    <string name="subs_delete_confirm_title">حذف الاشتراك؟</string>
+    <string name="subs_delete_confirm_body">سيتم حذف "%1$s" وجميع خوادمه.</string>
+
+    <string name="info_details">تفاصيل الاتصال</string>
+    <string name="info_ipv4">IPv4</string>
+    <string name="info_ipv6">IPv6</string>
+    <string name="info_isp">مزود خدمة الإنترنت</string>
+    <string name="info_location">الموقع</string>
+    <string name="info_refresh">تحديث</string>
+    <string name="info_no_ip">جارٍ البحث عن عنوان IP…</string>
+    <string name="info_no_ipv6">غير متوفر</string>
+    <string name="info_unknown_location">موقع غير معروف</string>
+    <string name="info_tap_to_refresh">اضغط على المربع لإعادة جلب المعلومات</string>
+
+    <string name="vault_pick_servers">اختر الخوادم لقفلها</string>
+    <string name="vault_form_name">اسم العرض</string>
+    <string name="vault_name_numbered">ستتم إضافة أرقام إلى أسماء الخوادم تلقائياً</string>
+    <string name="vault_combine_one">ضع جميع الخوادم المحددة في إعداد مقفل واحد</string>
+    <string name="vault_password">كلمة المرور</string>
+    <string name="vault_toggle_password">إظهار أو إخفاء كلمة المرور</string>
+    <string name="nav_locked">الخزنة</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <string name="state_idle">غير متصل</string>
+    <string name="state_connecting">جارٍ الاتصال…</string>
+    <string name="state_connected">متصل</string>
+    <string name="state_reconnecting">جارٍ إعادة الاتصال…</string>
+    <string name="state_disconnecting">جارٍ قطع الاتصال…</string>
+    <string name="state_error">فشل الاتصال</string>
+
+    <string name="action_connect">اتصال</string>
+    <string name="action_disconnect">قطع الاتصال</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_retry">إعادة المحاولة</string>
+
+    <string name="home_no_config_title">لا يوجد إعداد نشط</string>
+    <string name="home_no_config_body">أضف إعداداً أو استورد ملف خزنة مشتركاً للبدء.</string>
+    <string name="home_select_config">اختر إعداداً</string>
+    <string name="home_upload">رفع</string>
+    <string name="home_download">تنزيل</string>
+    <string name="home_duration">المدة</string>
+    <string name="home_ping">زمن الاستجابة</string>
+    <string name="home_tap_to_change_vault">اضغط لاختيار إعداد مقفل</string>
+    <string name="home_tap_to_change">اضغط لتغيير الخادم</string>
+
+    <string name="configs_title">الإعدادات</string>
+    <string name="configs_empty_title">لا توجد إعدادات بعد</string>
+    <string name="configs_empty_body">أضف إعداد خادم بلصق رابط مشاركة أو استيراد JSON أو مسح رمز QR.</string>
+    <string name="configs_add">إضافة إعداد</string>
+    <string name="configs_add_paste">لصق رابط مشاركة</string>
+    <string name="configs_add_import">استيراد JSON</string>
+    <string name="configs_add_scan">مسح رمز QR</string>
+    <string name="configs_set_active">تعيين كنشط</string>
+    <string name="config_active">نشط</string>
+    <string name="config_ping">زمن الاستجابة</string>
+
+    <string name="vault_title">الخزنة</string>
+    <string name="vault_intro_title">الإعدادات المقفلة</string>
+    <string name="vault_intro_body">شارك الخادم كملف .zsx. يتصل التطبيق دون إظهار الإعداد، لكن ZedSecure مفتوح المصدر؛ لذلك هذا يخفي الإعداد عن العرض ولا يجعله سرياً تماماً. تحدد كلمة المرور من يستطيع استيراده.</string>
+    <string name="vault_create">إنشاء إعداد مقفل</string>
+    <string name="vault_import">استيراد ملف .zsx</string>
+    <string name="vault_empty_title">الخزنة فارغة</string>
+    <string name="vault_empty_body">أنشئ إعداداً مقفلاً لمشاركته بشكل خاص، أو استورد ملف .zsx أرسله لك شخص آخر.</string>
+    
+    <string name="vault_form_source">مصدر الإعداد</string>
+    <string name="vault_form_name_en">الاسم باللغة الإنجليزية</string>
+    <string name="vault_form_name_fa">الاسم باللغة الفارسية</string>
+    <string name="vault_form_note">ملاحظة</string>
+    <string name="vault_form_password_optional">كلمة المرور (اختيارية)</string>
+    <string name="vault_form_expiry_days">مدة الصلاحية بالأيام</string>
+    <string name="vault_create_and_share">إنشاء ومشاركة</string>
+
+    <string name="logs_sites">المواقع</string>
+    <string name="logs_sites_search">البحث عن موقع</string>
+    <string name="logs_sites_empty">لا توجد مواقع مسجلة</string>
+    <string name="conn_route_proxy">عبر البروكسي</string>
+    <string name="conn_route_direct">اتصال مباشر</string>
+    <string name="conn_route_block">محظور</string>
+    <string name="conn_route_dns">طلب DNS</string>
+    <string name="noir_live_routing">التوجيه المباشر</string>
+    <string name="noir_live_routing_all">كل الاتصالات</string>
+    <string name="noir_live_routing_wait">بانتظار الاتصالات…</string>
+
+    <string name="noir_home_quick">إجراءات سريعة</string>
+    <string name="noir_home_all_servers">كل الخوادم</string>
+    <string name="noir_home_session_total">إجمالي الجلسة</string>
+    <string name="noir_home_tap_disconnect">اضغط لقطع الاتصال</string>
+    <string name="noir_home_info_failed">تعذر جلب معلومات الشبكة</string>
+    <string name="noir_home_route">مسار الاتصال</string>
+    <string name="noir_home_this_device">هذا الجهاز</string>
+    <string name="noir_home_your_network">شبكتك</string>
+
+    <string name="noir_servers_badge_live">متصل الآن</string>
+    <string name="noir_servers_badge_selected">محدد</string>
+    <string name="noir_servers_use">استخدم هذا الخادم</string>
+    <string name="noir_servers_switch">تبديل الخادم</string>
+    <string name="noir_servers_in_use">قيد الاستخدام</string>
+    <string name="noir_servers_show_details">إظهار التفاصيل</string>
+    <string name="noir_servers_hide_details">إخفاء التفاصيل</string>
+    <string name="noir_servers_qr">رمز QR</string>
+    <string name="noir_servers_move">نقل</string>
+    <string name="noir_servers_no_match">لا توجد نتائج</string>
+    <string name="noir_servers_no_match_body">جرّب البحث باسم آخر أو تغيير عوامل التصفية.</string>
+    <string name="noir_servers_manage">إدارة الخوادم</string>
+
+    <string name="sbx_sudoku_key">مفتاح Sudoku</string>
+    <string name="sbx_sudoku_table">جدول Sudoku</string>
+    <string name="sbx_sudoku_packed">Sudoku مضغوط</string>
+    <string name="sbx_sudoku_custom_tables">جداول مخصصة</string>
+    <string name="sbx_http_mask">تمويه HTTP</string>
+    <string name="sbx_mask_mode_hint">اختر وضع التمويه</string>
+    <string name="sbx_https">HTTPS</string>
+    <string name="sbx_multiplex">تعدد الإرسال</string>
+    <string name="sbx_pinned_cert">شهادة مثبتة</string>
+    <string name="sbx_shadowquic_sni_hint">أدخل اسم خادم SNI</string>
+    <string name="sbx_port_range">نطاق المنافذ</string>
+    <string name="sbx_handshake">المصافحة</string>
+    <string name="sbx_mtu">حجم MTU</string>
+    <string name="sbx_traffic_pattern">نمط حركة المرور</string>
+    <string name="sbx_http3">HTTP/3</string>
+
+    <string name="vault_password">كلمة المرور</string>
+    <string name="vault_toggle_password">إظهار أو إخفاء كلمة المرور</string>
+    
