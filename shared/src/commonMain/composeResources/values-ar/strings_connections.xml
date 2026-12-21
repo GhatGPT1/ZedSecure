@@ -1,0 +1,13 @@
+
+<resources>
+    <string name="logs_sites">المواقع</string>
+    <string name="logs_sites_search">البحث عن موقع</string>
+    <string name="logs_sites_empty">لا توجد مواقع مسجلة</string>
+    <string name="conn_route_proxy">عبر البروكسي</string>
+    <string name="conn_route_direct">اتصال مباشر</string>
+    <string name="conn_route_block">محظور</string>
+    <string name="conn_route_dns">طلب DNS</string>
+    <string name="noir_live_routing">التوجيه المباشر</string>
+    <string name="noir_live_routing_all">كل الاتصالات</string>
+    <string name="noir_live_routing_wait">بانتظار الاتصالات...</string>
+</resources>
