@@ -1,0 +1,15 @@
+
+<resources>
+    <string name="noir_servers_badge_live">متصل الآن</string>
+    <string name="noir_servers_badge_selected">محدد</string>
+    <string name="noir_servers_use">استخدم هذا الخادم</string>
+    <string name="noir_servers_switch">تبديل الخادم</string>
+    <string name="noir_servers_in_use">قيد الاستخدام</string>
+    <string name="noir_servers_show_details">إظهار التفاصيل</string>
+    <string name="noir_servers_hide_details">إخفاء التفاصيل</string>
+    <string name="noir_servers_qr">رمز QR</string>
+    <string name="noir_servers_move">نقل</string>
+    <string name="noir_servers_no_match">لا توجد نتائج</string>
+    <string name="noir_servers_no_match_body">جرّب البحث باسم آخر أو تغيير عوامل التصفية.</string>
+    <string name="noir_servers_manage">إدارة الخوادم</string>
+</resources>
